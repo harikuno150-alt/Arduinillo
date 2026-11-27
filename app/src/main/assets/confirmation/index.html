@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+  <title>Confirmación</title>
+  <link rel="stylesheet" href="bootstrap.min.css">
+  <link rel="stylesheet" href="confirmation.css">
+  <script defer src="bootstrap.bundle.min.js"></script>
+  <script defer src="confirmation.js"></script>
+</head>
+<body>
+  <div class="modal" id="confirmation" tabindex="-1" aria-labelledby="title" aria-describedby="description">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-body p-4 text-center">
+          <div class="action-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M12 8v5m0 3h.01M10.3 4.7l-8 14a1 1 0 0 0 .9 1.5h17.6a1 1 0 0 0 .9-1.5l-8-14a2 2 0 0 0-3.4 0Z"/>
+            </svg>
+          </div>
+          <h1 class="h5 fw-bold mt-3 mb-2" id="title"></h1>
+          <p class="text-body-secondary mb-0" id="description"></p>
+        </div>
+        <div class="modal-footer d-flex gap-2 justify-content-center px-3 pb-3">
+          <a class="btn btn-outline-secondary" id="cancel" href="/confirmation-action/cancel"></a>
+          <a class="btn btn-danger" id="confirm" href="/confirmation-action/confirm"></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

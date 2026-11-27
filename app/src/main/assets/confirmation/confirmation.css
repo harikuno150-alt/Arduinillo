@@ -1,0 +1,19 @@
+body { background: transparent; }
+.modal { --bs-modal-width: 420px; --bs-modal-border-radius: 1.25rem; }
+.modal-dialog { margin-inline: max(1rem, env(safe-area-inset-left)) max(1rem, env(safe-area-inset-right)); }
+.modal-content { border-color: var(--bs-border-color); }
+.modal-footer > a { margin: 0; white-space: normal; }
+.modal-footer .btn { min-height: 44px; display: inline-grid; place-items: center; }
+.action-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--bs-danger-bg-subtle);
+  color: var(--bs-danger-text-emphasis);
+}
+#description { overflow-wrap: anywhere; }
+@media (min-width: 576px) {
+  .modal-dialog { margin-inline: auto; }
+}
