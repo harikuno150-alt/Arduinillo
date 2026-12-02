@@ -15,7 +15,7 @@ internal class AccessApi(address: String) {
     init {
         val uri = Uri.parse(base)
         val localDebug = BuildConfig.DEBUG && uri.scheme == "http" &&
-            uri.host in setOf("127.0.0.1", "localhost", "10.0.2.2")
+                uri.host in setOf("127.0.0.1", "localhost", "10.0.2.2", "174.129.239.46")
         require((uri.scheme == "https" || localDebug) && !uri.host.isNullOrBlank() &&
             uri.userInfo == null && uri.query == null && uri.fragment == null &&
             uri.path.isNullOrEmpty()) { "Introduce la dirección HTTPS, sin rutas. Ejemplo https://iot.ejemplo.cl" }
